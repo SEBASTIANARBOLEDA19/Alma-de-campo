@@ -1,0 +1,8 @@
+{
+  "name": "Alma de Campo — Mermeladas Artesanales",
+  "description": "Tienda en línea e historia de Alma de Campo: mermeladas artesanales hechas con fruta fresca del campo y combinaciones extraordinarias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
